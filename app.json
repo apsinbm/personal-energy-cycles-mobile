@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Nine Star Ki",
-    "slug": "nine-star-ki",
+    "name": "Personal Energy Cycles",
+    "slug": "personal-energy-cycles",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/Thumb.png",
@@ -17,7 +17,7 @@
     ],
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.ninestarki.mobile"
+      "bundleIdentifier": "com.personalenergycycles.mobile"
     },
     "android": {
       "adaptiveIcon": {
@@ -37,6 +37,6 @@
         }
       ]
     ],
-    "scheme": "ninestarki"
+    "scheme": "personalenergycycles"
   }
 }

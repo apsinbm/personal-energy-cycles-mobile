@@ -51,27 +51,27 @@ export default function Home() {
       </View>
       <ScrollView style={[styles.container, { backgroundColor: colors.background }]}>
         <View style={styles.header}>
-          <Text style={typography.h1}>Nine Star Ki</Text>
-          <Text style={[typography.h3, { marginTop: Spacing.xs }]}>Calculate Your Profile</Text>
+          <Text style={typography.h1}>Personal Energy Cycles</Text>
+          <Text style={[typography.h3, { marginTop: Spacing.xs }]}>Discover Your Life Path</Text>
         </View>
 
         <Card style={styles.card}>
           <Text style={[typography.h3, { marginBottom: Spacing.sm }]}>Welcome</Text>
           <Text style={typography.body}>
-            Discover your Nine Star Ki profile - an ancient system that reveals your personality, strengths, and life path based on your birth date.
+            Discover your personal energy profile through an ancient system that maps your life path and growth cycles based on your birth date. Understand your natural patterns, strengths, and how to work with your energy flow.
           </Text>
         </Card>
 
         <Card style={styles.card}>
           <Text style={[typography.h3, { marginBottom: Spacing.sm }]}>How It Works</Text>
           <Text style={typography.body}>
-            Enter your birth date and we'll calculate your three stars: Principal (your character), Month (your inner nature), and Energetic (your action style).
+            Enter your birth date and we'll reveal your three-number pattern: your main character traits, your emotional nature, and your action style. This personal map helps you understand yourself better and navigate life with greater awareness.
           </Text>
         </Card>
 
         <View style={styles.buttonContainer}>
           <Button
-            title="Calculate My Profile"
+            title="Discover My Profile"
             onPress={() => router.push('/calculator')}
             variant="primary"
           />
@@ -84,7 +84,7 @@ export default function Home() {
         </View>
 
         <View style={[styles.footer, { borderTopColor: colors.border }]}>
-          <Text style={typography.caption}>Nine Star Ki Calculator</Text>
+          <Text style={typography.caption}>Personal Energy Cycles</Text>
           <Text style={[typography.label, { marginTop: Spacing.xs }]}>Based on traditional solar calendar calculations</Text>
         </View>
       </ScrollView>

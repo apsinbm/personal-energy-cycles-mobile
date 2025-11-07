@@ -58,7 +58,7 @@ export default function Results() {
     <SafeArea>
       <ScrollView style={[styles.container, { backgroundColor: colors.background }]}>
         <View style={styles.header}>
-          <Text style={typography.h1}>Your Nine Star Ki Profile</Text>
+          <Text style={typography.h1}>Your Personal Energy Profile</Text>
         </View>
 
         {/* Three Stars Display */}
@@ -187,7 +187,7 @@ export default function Results() {
         </Card>
 
         <Button
-          title="Calculate Another Profile"
+          title="Discover Another Profile"
           onPress={() => router.push('/calculator')}
           variant="primary"
         />

@@ -79,7 +79,7 @@ export default function Calculator() {
       </View>
       <ScrollView style={[styles.container, { backgroundColor: colors.background }]}>
         <View style={styles.header}>
-          <Text style={typography.h1}>Nine Star Ki Calculator</Text>
+          <Text style={typography.h1}>Discover Your Energy Profile</Text>
         </View>
 
         {/* Your Personal Pattern Section */}
@@ -88,10 +88,10 @@ export default function Calculator() {
             Your Personal Pattern
           </Text>
           <Text style={[typography.body, { color: colors.text, lineHeight: 24, marginBottom: Spacing.md }]}>
-            Nine Star Ki uses your birth date to reveal three numbers that describe your inner design—like a user manual for how you're wired.
+            This system uses your birth date to reveal three numbers that describe your inner design—like a user manual for how you're wired and how you naturally move through life.
           </Text>
           <Text style={[typography.body, { color: colors.text, lineHeight: 24, marginBottom: Spacing.sm }]}>
-            Based on the ancient Lo Shu square and the solar calendar, this system has been used for over 4,000 years to understand:
+            Based on ancient wisdom and the solar calendar, this personal development system has been used for thousands of years to understand:
           </Text>
           <View style={styles.bulletList}>
             <Text style={[typography.body, { color: colors.text, lineHeight: 24 }]}>
@@ -189,7 +189,7 @@ export default function Calculator() {
         </Card>
 
         <Button
-          title={isCalculating ? 'Calculating...' : 'Calculate My Profile'}
+          title={isCalculating ? 'Discovering...' : 'Discover My Profile'}
           onPress={handleCalculate}
           variant="primary"
           disabled={isCalculating}

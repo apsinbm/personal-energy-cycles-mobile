@@ -7,7 +7,7 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>$(DEVELOPMENT_LANGUAGE)</string>
     <key>CFBundleDisplayName</key>
-    <string>Nine Star Ki</string>
+    <string>Personal Energy Cycles</string>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>CFBundleIdentifier</key>
@@ -27,8 +27,8 @@
       <dict>
         <key>CFBundleURLSchemes</key>
         <array>
-          <string>ninestarki</string>
-          <string>com.ninestarki.mobile</string>
+          <string>personalenergycycles</string>
+          <string>com.personalenergycycles.mobile</string>
         </array>
       </dict>
     </array>

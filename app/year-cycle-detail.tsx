@@ -76,7 +76,7 @@ export default function YearCycleDetailScreen() {
         {/* Header */}
         <View style={[styles.headerSection, { backgroundColor: colors.surface }]}>
           <Text style={[typography.h3, { color: colors.text, textAlign: 'center' }]}>
-            Nine Star Ki Year Reading
+            Your Year Cycle Reading
           </Text>
           <Text
             style={[

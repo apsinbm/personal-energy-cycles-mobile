@@ -15,13 +15,13 @@ export default function Educational() {
     <SafeArea>
       <ScrollView style={[styles.container, { backgroundColor: colors.background }]}>
         <View style={styles.header}>
-          <Text style={typography.h1}>Learn About Nine Star Ki</Text>
+          <Text style={typography.h1}>Learn About Your Energy Profile</Text>
         </View>
 
         <Card>
-          <Text style={typography.h3}>What is Nine Star Ki?</Text>
+          <Text style={typography.h3}>What is This System?</Text>
           <Text style={[typography.body, { marginTop: Spacing.sm }]}>
-            Nine Star Ki is an ancient divination system based on the Chinese solar calendar. It uses numbers 1-9 to describe personality traits, strengths, and life patterns.
+            This is an ancient personal development system based on the solar calendar. It uses numbers 1-9 to map your personality traits, natural strengths, and life patterns. Think of it as a guide to understanding yourself better and working with your natural energy flow.
           </Text>
         </Card>
 
@@ -44,7 +44,7 @@ export default function Educational() {
         <Card>
           <Text style={typography.h3}>The Solar Calendar</Text>
           <Text style={[typography.body, { marginTop: Spacing.sm }]}>
-            Nine Star Ki uses the solar calendar, not the Gregorian calendar. The solar year begins at Li Chun (Start of Spring), around February 4th each year.
+            This system uses the solar calendar, not the Gregorian calendar. The solar year begins at Li Chun (Start of Spring), around February 4th each year. This precise timing ensures accurate calculations of your personal energy patterns.
           </Text>
         </Card>
 
