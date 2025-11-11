@@ -6,7 +6,6 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
-    "privacy": "https://raw.githubusercontent.com/apsinbm/personal-energy-cycles-privacy/master/PRIVACY.md",
     "splash": {
       "image": "./assets/splash.png",
       "resizeMode": "contain",
