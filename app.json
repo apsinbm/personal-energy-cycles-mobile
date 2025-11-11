@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "Personal Energy Cycles",
+    "name": "P.E.C.",
     "slug": "personal-energy-cycles",
-    "version": "1.0.0",
+    "version": "1.0.10",
     "orientation": "portrait",
-    "icon": "./assets/Thumb.png",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
-    "privacy": "https://raw.githubusercontent.com/apsinbm/personal-energy-cycles-mobile/master/PRIVACY.md",
+    "privacy": "https://raw.githubusercontent.com/apsinbm/personal-energy-cycles-privacy/master/PRIVACY.md",
     "splash": {
       "image": "./assets/splash.png",
       "resizeMode": "contain",
@@ -37,6 +37,15 @@
         }
       ]
     ],
-    "scheme": "personalenergycycles"
+    "scheme": "personalenergycycles",
+    "owner": "patopopo",
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "9a6e4e3b-9e19-45f5-b330-1cfadbb52f84"
+      }
+    }
   }
 }

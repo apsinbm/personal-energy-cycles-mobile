@@ -1,58 +1,61 @@
-import { TextStyle } from 'react-native';
+import { TextStyle, Platform } from 'react-native';
 import { Colors } from './colors';
+
+// iPhone font scale factor (5% reduction = 0.95)
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 
 // Base typography styles (without color - added dynamically)
 const baseTypography = {
   // Headings
   h1: {
-    fontSize: 32,
+    fontSize: Math.round(32 * IPHONE_FONT_SCALE),
     fontWeight: '700',
-    lineHeight: 40,
+    lineHeight: Math.round(40 * IPHONE_FONT_SCALE),
   } as TextStyle,
 
   h2: {
-    fontSize: 24,
+    fontSize: Math.round(24 * IPHONE_FONT_SCALE),
     fontWeight: '600',
-    lineHeight: 32,
+    lineHeight: Math.round(32 * IPHONE_FONT_SCALE),
   } as TextStyle,
 
   h3: {
-    fontSize: 20,
+    fontSize: Math.round(20 * IPHONE_FONT_SCALE),
     fontWeight: '600',
-    lineHeight: 28,
+    lineHeight: Math.round(28 * IPHONE_FONT_SCALE),
   } as TextStyle,
 
   h4: {
-    fontSize: 18,
+    fontSize: Math.round(18 * IPHONE_FONT_SCALE),
     fontWeight: '500',
-    lineHeight: 26,
+    lineHeight: Math.round(26 * IPHONE_FONT_SCALE),
   } as TextStyle,
 
   // Body text
   body: {
-    fontSize: 16,
+    fontSize: Math.round(16 * IPHONE_FONT_SCALE),
     fontWeight: '400',
-    lineHeight: 24,
+    lineHeight: Math.round(24 * IPHONE_FONT_SCALE),
   } as TextStyle,
 
   // Secondary body text
   bodySecondary: {
-    fontSize: 16,
+    fontSize: Math.round(16 * IPHONE_FONT_SCALE),
     fontWeight: '400',
-    lineHeight: 24,
+    lineHeight: Math.round(24 * IPHONE_FONT_SCALE),
   } as TextStyle,
 
   // Labels and captions
   caption: {
-    fontSize: 14,
+    fontSize: Math.round(14 * IPHONE_FONT_SCALE),
     fontWeight: '600',
-    lineHeight: 20,
+    lineHeight: Math.round(20 * IPHONE_FONT_SCALE),
   } as TextStyle,
 
   label: {
-    fontSize: 13,
+    fontSize: Math.round(13 * IPHONE_FONT_SCALE),
     fontWeight: '600',
-    lineHeight: 18,
+    lineHeight: Math.round(18 * IPHONE_FONT_SCALE),
   } as TextStyle,
 } as const;
 

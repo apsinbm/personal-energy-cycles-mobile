@@ -1,6 +1,8 @@
 import { useRouter, Stack } from 'expo-router';
 import { useState } from 'react';
 import { ScrollView, View, Text, StyleSheet, Alert, Platform, ActivityIndicator, Pressable, SafeAreaView } from 'react-native';
+
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 import DateTimePicker from '@react-native-community/datetimepicker';
 import { Button, Card } from '../src/components';
 import { Ionicons } from '@expo/vector-icons';
@@ -70,7 +72,7 @@ export default function Calculator() {
           />
           <Text style={{
             color: colors.text,
-            fontSize: 17,
+            fontSize: Math.round(17 * IPHONE_FONT_SCALE),
             marginLeft: 4,
           }}>
             Back

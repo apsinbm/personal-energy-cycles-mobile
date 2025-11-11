@@ -1,7 +1,9 @@
 import { useState } from 'react';
-import { View, TextInput, Text, StyleSheet, ViewStyle } from 'react-native';
+import { View, TextInput, Text, StyleSheet, ViewStyle, Platform } from 'react-native';
 import { useTheme } from '../context/ThemeContext';
 import { Spacing } from '../theme/spacing';
+
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 
 interface InputProps {
   label: string;
@@ -54,17 +56,17 @@ const styles = StyleSheet.create({
     marginVertical: Spacing.sm,
   },
   label: {
-    fontSize: 14,
+    fontSize: Math.round(14 * IPHONE_FONT_SCALE),
     fontWeight: '600',
     marginBottom: Spacing.sm,
-    lineHeight: 20,
+    lineHeight: Math.round(20 * IPHONE_FONT_SCALE),
   },
   input: {
     borderRadius: 8,
     paddingHorizontal: Spacing.sm,
     paddingVertical: Spacing.md,
-    fontSize: 16,
-    lineHeight: 24,
+    fontSize: Math.round(16 * IPHONE_FONT_SCALE),
+    lineHeight: Math.round(24 * IPHONE_FONT_SCALE),
     minHeight: 48,
   },
 });

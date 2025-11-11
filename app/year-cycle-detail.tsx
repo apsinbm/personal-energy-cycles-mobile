@@ -1,11 +1,13 @@
 import React from 'react';
-import { View, Text, ScrollView, StyleSheet, SafeAreaView, Pressable } from 'react-native';
+import { View, Text, ScrollView, StyleSheet, SafeAreaView, Pressable, Platform } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../src/context/ThemeContext';
 import { SeasonColors, DarkSeasonColors } from '../src/theme/colors';
 import { getTypography } from '../src/theme/typography';
 import { Spacing } from '../src/theme/spacing';
+
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 
 /**
  * Year Cycle Detail Screen
@@ -64,7 +66,7 @@ export default function YearCycleDetailScreen() {
           />
           <Text style={{
             color: colors.text,
-            fontSize: 17,
+            fontSize: Math.round(17 * IPHONE_FONT_SCALE),
             marginLeft: 4,
           }}>
             Back
@@ -91,7 +93,7 @@ export default function YearCycleDetailScreen() {
         {/* Large cycle number badge */}
         <View style={styles.badgeContainer}>
           <View style={[styles.largeBadge, { backgroundColor: seasonColor }]}>
-            <Text style={{ color: '#FFFFFF', fontSize: 48, fontWeight: 'bold' }}>
+            <Text style={{ color: '#FFFFFF', fontSize: Math.round(48 * IPHONE_FONT_SCALE), fontWeight: 'bold' }}>
               {cycleNumber}
             </Text>
           </View>

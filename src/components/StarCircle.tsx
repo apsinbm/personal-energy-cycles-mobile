@@ -1,6 +1,8 @@
-import { View, Text, StyleSheet, AccessibilityInfo } from 'react-native';
+import { View, Text, StyleSheet, AccessibilityInfo, Platform } from 'react-native';
 import { StarColors, Colors } from '../theme/colors';
 import { Spacing } from '../theme/spacing';
+
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 
 interface StarCircleProps {
   star: number;
@@ -50,15 +52,15 @@ const styles = StyleSheet.create({
     marginBottom: Spacing.sm,
   },
   starText: {
-    fontSize: 32,
+    fontSize: Math.round(32 * IPHONE_FONT_SCALE),
     fontWeight: 'bold',
     color: Colors.background,
-    lineHeight: 40,
+    lineHeight: Math.round(40 * IPHONE_FONT_SCALE),
   },
   label: {
-    fontSize: 13,
+    fontSize: Math.round(13 * IPHONE_FONT_SCALE),
     color: Colors.textSecondary,
     textAlign: 'center',
-    lineHeight: 18,
+    lineHeight: Math.round(18 * IPHONE_FONT_SCALE),
   },
 });

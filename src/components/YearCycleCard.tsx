@@ -1,11 +1,13 @@
 import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet, Platform } from 'react-native';
 import { YearCycle } from '../../types/year-cycles';
 import Card from './Card';
 import { useTheme } from '../context/ThemeContext';
 import { SeasonColors, DarkSeasonColors } from '../theme/colors';
 import { Typography, getTypography } from '../theme/typography';
 import { Spacing } from '../theme/spacing';
+
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 
 interface YearCycleCardProps {
   cycle: YearCycle;
@@ -32,7 +34,7 @@ export function YearCycleCard({ cycle, showSolarYear, solarYear }: YearCycleCard
       {/* Header with Year Number and Name */}
       <View style={styles.header}>
         <View style={[styles.yearBadge, { backgroundColor: seasonColor }]}>
-          <Text style={{ color: '#FFFFFF', fontSize: 28, fontWeight: 'bold' }}>
+          <Text style={{ color: '#FFFFFF', fontSize: Math.round(28 * IPHONE_FONT_SCALE), fontWeight: 'bold' }}>
             {cycle.number}
           </Text>
         </View>
@@ -73,7 +75,7 @@ export function YearCycleCard({ cycle, showSolarYear, solarYear }: YearCycleCard
               },
             ]}
           >
-            <Text style={[typography.label, { color: colors.text, fontSize: 12 }]}>
+            <Text style={[typography.label, { color: colors.text, fontSize: Math.round(12 * IPHONE_FONT_SCALE) }]}>
               {keyword}
             </Text>
           </View>

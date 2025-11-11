@@ -1,11 +1,13 @@
 import React from 'react';
-import { View, Text, StyleSheet, Pressable } from 'react-native';
+import { View, Text, StyleSheet, Pressable, Platform } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../context/ThemeContext';
 import { SeasonColors, DarkSeasonColors } from '../theme/colors';
 import { getTypography } from '../theme/typography';
 import { Spacing } from '../theme/spacing';
 import { StarNumber } from '../../types/nine-star-ki';
+
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 
 interface YearCycleListItemProps {
   /** Calendar year (e.g., 2025) */
@@ -75,7 +77,7 @@ export function YearCycleListItem({
 
       {/* Badge with cycle number */}
       <View style={[styles.badge, { backgroundColor: seasonColor }]}>
-        <Text style={{ color: '#FFFFFF', fontSize: 16, fontWeight: '600' }}>
+        <Text style={{ color: '#FFFFFF', fontSize: Math.round(16 * IPHONE_FONT_SCALE), fontWeight: '600' }}>
           {cycleNumber}
         </Text>
       </View>
@@ -118,6 +120,6 @@ const styles = StyleSheet.create({
   },
   nameText: {
     flex: 1,
-    fontSize: 16,
+    fontSize: Math.round(16 * IPHONE_FONT_SCALE),
   },
 });

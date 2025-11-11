@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { View, Text, FlatList, StyleSheet, SafeAreaView, Pressable } from 'react-native';
+import { View, Text, FlatList, StyleSheet, SafeAreaView, Pressable, Platform } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { NineStarKiProfile } from '../types/nine-star-ki';
@@ -8,6 +8,8 @@ import { YearCycleListItem } from '../src/components/YearCycleListItem';
 import { useTheme } from '../src/context/ThemeContext';
 import { getTypography } from '../src/theme/typography';
 import { Spacing } from '../src/theme/spacing';
+
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 
 /**
  * Year Cycles Screen
@@ -66,7 +68,7 @@ export default function YearCyclesScreen() {
             />
             <Text style={{
               color: colors.text,
-              fontSize: 17,
+              fontSize: Math.round(17 * IPHONE_FONT_SCALE),
               marginLeft: 4,
             }}>
               Back
@@ -102,7 +104,7 @@ export default function YearCyclesScreen() {
           />
           <Text style={{
             color: colors.text,
-            fontSize: 17,
+            fontSize: Math.round(17 * IPHONE_FONT_SCALE),
             marginLeft: 4,
           }}>
             Back

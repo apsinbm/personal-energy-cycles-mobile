@@ -1,6 +1,8 @@
-import { Pressable, Text, StyleSheet, ViewStyle } from 'react-native';
+import { Pressable, Text, StyleSheet, ViewStyle, Platform } from 'react-native';
 import { useTheme } from '../context/ThemeContext';
 import { Spacing } from '../theme/spacing';
+
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 
 interface ButtonProps {
   title: string;
@@ -62,8 +64,8 @@ const styles = StyleSheet.create({
     opacity: 0.5,
   },
   text: {
-    fontSize: 16,
+    fontSize: Math.round(16 * IPHONE_FONT_SCALE),
     fontWeight: '600',
-    lineHeight: 20,
+    lineHeight: Math.round(20 * IPHONE_FONT_SCALE),
   },
 });

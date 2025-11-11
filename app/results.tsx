@@ -1,5 +1,5 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { ScrollView, View, Text, StyleSheet, Linking, TouchableOpacity } from 'react-native';
+import { ScrollView, View, Text, StyleSheet, Linking, TouchableOpacity, Platform } from 'react-native';
 import { SafeArea, Button, Card, StarCircle, YearCycleCard } from '../src/components';
 import { Colors, StarColors } from '../src/theme/colors';
 import { Typography, getTypography } from '../src/theme/typography';
@@ -8,6 +8,8 @@ import { useTheme } from '../src/context/ThemeContext';
 import { getStarMetadata, getCombination } from '../lib/data';
 import { getCurrentYearCycle } from '../lib/calculator/year-cycle-calculator';
 import type { NineStarKiProfile, StarNumber } from '../types/nine-star-ki';
+
+const IPHONE_FONT_SCALE = Platform.OS === 'ios' && !__DEV__ ? 0.95 : 1;
 
 export default function Results() {
   const router = useRouter();
@@ -164,7 +166,7 @@ export default function Results() {
             style={[styles.viewAllButton, { backgroundColor: colors.accent }]}
             activeOpacity={0.8}
           >
-            <Text style={[typography.label, { color: '#FFFFFF', textAlign: 'center', fontWeight: '600', fontSize: 16 }]}>
+            <Text style={[typography.label, { color: '#FFFFFF', textAlign: 'center', fontWeight: '600', fontSize: Math.round(16 * IPHONE_FONT_SCALE) }]}>
               View All Years in Your Cycle
             </Text>
           </TouchableOpacity>
@@ -180,7 +182,7 @@ export default function Results() {
             style={[styles.linkButton, { backgroundColor: colors.primary }]}
             activeOpacity={0.8}
           >
-            <Text style={[typography.label, { color: colors.background, textAlign: 'center', fontWeight: '600', fontSize: 16 }]}>
+            <Text style={[typography.label, { color: colors.background, textAlign: 'center', fontWeight: '600', fontSize: Math.round(16 * IPHONE_FONT_SCALE) }]}>
               Learn More →
             </Text>
           </TouchableOpacity>
@@ -267,10 +269,10 @@ const styles = StyleSheet.create({
   },
   descriptiveLabel: {
     ...Typography.label,
-    fontSize: 11,
+    fontSize: Math.round(11 * IPHONE_FONT_SCALE),
     fontWeight: '500',
     textAlign: 'center',
-    lineHeight: 15,
+    lineHeight: Math.round(15 * IPHONE_FONT_SCALE),
   },
   linkButton: {
     paddingVertical: Spacing.md,
